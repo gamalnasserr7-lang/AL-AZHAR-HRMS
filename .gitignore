@@ -1,0 +1,6 @@
+build/
+dist/
+nbproject/private/
+*.class
+hrms_data.ser
+AL_AZHAR_Report.txt
